@@ -12,13 +12,13 @@ library is imported.
 
 import os
 
-# The judged winner: one smart addition (a chili-crisp finish), concrete
-# sensory texture (silky curds, lacy edges, crispy bits) and an end
-# reversal — the crispy bits, not the yolk, are the best part.
+# The judged winner (revision round 2): one smart addition (a chili-crisp
+# finish), concrete sensory texture (laces, gold, crisp, red oil) and an
+# end reversal — the personified sequence ends with the yolk yielding.
 ENTRY_LINE = (
-    "Soft-scramble one egg in cold butter until it forms silky curds, "
-    "finish with chili crisp so the edges turn lacy \u2014 the crispy bits "
-    "are the best part."
+    "Fry one egg until the edge laces and the yolk stays gold, then let "
+    "chili crisp melt across it \u2014 the red oil moves first, the crisp "
+    "follows, the yolk yields."
 )
 
 GATE_MAX_CHARS = 179  # task limit; the sealed gate allows 1-199
